@@ -1,0 +1,86 @@
+.tours-page { padding-bottom: 4rem; min-height: 100vh; }
+
+.tours-header {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  padding: 7rem 0 3rem;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+.tours-header .label-tag { color: rgba(255,255,255,0.8); }
+.tours-header .section-title { color: #fff; }
+.tours-header .section-subtitle { color: rgba(255,255,255,0.75); }
+.tours-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.header-search { display: flex; gap: 0.75rem; min-width: 300px; max-width: 450px; flex: 1; }
+.header-search .form-input { flex: 1; background: rgba(255,255,255,0.95); }
+
+.tours-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Filter Sidebar */
+.filter-sidebar {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  position: sticky;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.filter-section h4 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+.filter-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--text);
+}
+.filter-item input[type="radio"], .filter-item input[type="checkbox"] { accent-color: var(--primary); }
+.filter-item:hover, .filter-item.active { background: rgba(13,92,99,0.07); color: var(--primary); }
+.price-range { display: flex; align-items: center; gap: 0.5rem; }
+.price-range .form-input { padding: 0.5rem 0.75rem; font-size: 0.875rem; }
+.price-range span { color: var(--text-muted); flex-shrink: 0; }
+
+/* Main */
+.tours-main { min-width: 0; }
+.tours-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.tour-count { font-size: 0.9rem; color: var(--text-muted); }
+.tour-count strong { color: var(--text); font-size: 1.1rem; }
+.sort-select-wrap { display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: var(--text-muted); }
+
+@media (max-width: 1024px) {
+  .tours-layout { grid-template-columns: 1fr; }
+  .filter-sidebar { position: relative; top: auto; }
+  .tours-header-inner { flex-direction: column; }
+  .header-search { width: 100%; max-width: 100%; }
+}

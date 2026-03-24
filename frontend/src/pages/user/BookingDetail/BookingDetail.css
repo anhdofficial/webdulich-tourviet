@@ -1,0 +1,41 @@
+.booking-detail-page { padding-top: 6rem; padding-bottom: 4rem; background: var(--bg); min-height: 100vh; }
+.booking-card { background: #fff; border-radius: var(--radius-lg); padding: 2.5rem; box-shadow: var(--shadow-sm); border: 1px solid var(--border-light); }
+.booking-header-flex { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 2.5rem; flex-wrap: wrap; gap: 1rem; }
+.booking-title { font-size: 2rem; font-family: 'Playfair Display', serif; }
+.booking-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+.info-block h3 { font-family: 'DM Sans', sans-serif; font-size: 1.15rem; margin-bottom: 1.25rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
+
+/* Tour Card inside Detail */
+.b-tour-card { display: flex; gap: 1rem; border: 1px solid var(--border-light); padding: 1rem; border-radius: var(--radius); align-items: center; }
+.b-tour-img { width: 100px; height: 100px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
+.b-tour-details h4 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+.b-tour-details p { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.2rem; }
+
+/* Contact info list */
+.info-list { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+.info-list li { display: flex; font-size: 0.95rem; }
+.info-list span { width: 120px; color: var(--text-muted); }
+.info-list strong { color: var(--text); font-weight: 600; }
+
+/* Payment */
+.payment-summary { max-width: 400px; margin-left: auto; margin-bottom: 2rem; }
+.payment-summary h3 { font-size: 1.1rem; margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem; }
+.price-row { display: flex; justify-content: space-between; margin-bottom: 0.75rem; font-size: 0.95rem; }
+.price-row.discount { color: #059669; }
+.price-row.total { font-size: 1.25rem; font-weight: 800; border-top: 1px dashed var(--border); padding-top: 1rem; margin-top: 0.5rem; }
+
+.payment-success-info { margin-top: 1.5rem; padding: 1rem; background: rgba(5, 150, 105, 0.05); border: 1px solid rgba(5, 150, 105, 0.2); border-radius: var(--radius); color: #059669; font-size: 0.9rem; }
+.payment-success-info p { margin-bottom: 0.25rem; }
+
+/* Actions */
+.booking-actions { display: flex; justify-content: flex-end; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--border); }
+.payment-action-box { display: flex; gap: 0.5rem; }
+
+@media (max-width: 768px) {
+  .booking-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .booking-card { padding: 1.5rem; }
+  .payment-summary { margin-left: 0; max-width: 100%; }
+  .booking-actions { flex-direction: column; align-items: stretch; }
+  .payment-action-box { flex-direction: column; }
+  .price-row span:first-child { color: var(--text-muted); }
+}
